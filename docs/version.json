@@ -1,0 +1,7 @@
+{
+  "project": "jarvis-command-center",
+  "built_at": "2026-11-30T03:52:44.690399+00:00",
+  "source_sha256": "da8f20b5d7a71b1b8bb71879c68af19c08cc417b2dc2e4a08b39226370d62926",
+  "mode": "static-shell",
+  "external_network": false
+}
